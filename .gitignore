@@ -1,0 +1,14 @@
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Temporary files
+*.log
+*.tmp
+
+# Python (将来の可能性に備える)
+__pycache__/
+*.pyc
